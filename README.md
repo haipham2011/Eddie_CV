@@ -19,7 +19,7 @@ Relevant Coursework: Elementary Programming, Introduction to Cyber Security, Ele
 ### Spectrum Data Processing Tool — *Independent Project*
 - Developed a Python desktop application with a Tkinter GUI that processes, visualizes, and validates laboratory spectrum measurements across multiple experiments.
 - Reduced calculation time per measurement procedure from 1 hour to 5 minutes, enabling faster analysis while minimizing repetitive manual work.
-- Automated noise reduction and peak-area calculation at scale with 10k samples accross 20 measurements using NumPy's trapezoidal integration, separated data processing, visualization, and interface logic into maintainable modules.
+- Automated noise reduction and peak-area calculation for 10,000 samples across 20 measurement files using NumPy's trapezoidal integration, and separated data processing, visualization, and interface logic into maintainable modules.
 
 **Tools:** Python, NumPy, Matplotlib, Tkinter
 
