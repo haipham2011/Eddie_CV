@@ -17,20 +17,20 @@ Relevant Coursework: Elementary Programming, Introduction to Cyber Security, Ele
 ## Experience
 
 ### Spectrum Data Processing Tool — *Independent Project*
-- Built a Python desktop application with a Tkinter GUI to automate the processing and validation of laboratory spectrum measurement data across multiple experiments.
-- Cut per-procedure spectrum measurement calculation time from 1 hour to 5 minutes by automating noise reduction and peak-area calculation with NumPy's trapezoidal integration.
-- Structured the tool into separate data-processing, visualization, and interface modules, and validated it against 20 measurement files (500 samples each).
+- Developed a Python desktop application with a Tkinter GUI that processes, visualizes, and validates laboratory spectrum measurements across multiple experiments.
+- Reduced calculation time per measurement procedure from 1 hour to 5 minutes, enabling faster analysis while minimizing repetitive manual work.
+- Automated noise reduction and peak-area calculation at scale with 10k samples accross 20 measurements using NumPy's trapezoidal integration, separated data processing, visualization, and interface logic into maintainable modules.
 
-**Tools:** Python, NumPy, Matplotlib, Tkinter, Data Visualization
+**Tools:** Python, NumPy, Matplotlib, Tkinter
 
 ### Maze Solver & Algorithm Visualization Tool — *Independent Project (v1.0)*
-- Built a Python desktop application with a Tkinter GUI for loading, visualizing, and solving mazes using four pathfinding algorithms implemented entirely from scratch: A*, Greedy Best-First Search, Breadth-First Search (BFS), and Depth-First Search (DFS).
-- Designed an original Greedy Best-First Search heuristic based on Euclidean distance, and re-implemented A*, BFS, and DFS from scratch after studying their underlying mechanics in the Introduction to AI course.
-- Built a maze data loader that parses and validates external `.txt` grid files, and instrumented every algorithm to report explored tile count, route length, and runtime — enabling direct, side-by-side performance comparison of all four search strategies on the same maze.
+- Developed an interactive Python maze solver that finds and visualizes a traversable route from a start point to a destination in grid-based mazes loaded from external `.txt` files.
+- Scaled automated testing from initial 100-tile cases to mazes containing up to 10,000 tiles—a 100× increase—while eliminating hours of repeated manual runs and result tracking across four pathfinding strategies.
+- Implemented A*, Greedy Best-First Search, Breadth-First Search (BFS), and Depth-First Search (DFS) from scratch, designed a Euclidean-distance heuristic for Greedy search, and built a reusable `.txt` loader that validates new mazes and reports each algorithm's explored tile count, route length, and runtime without code changes.
 
 **Tools:** Python, Tkinter, Search Algorithms (A*, BFS, DFS, Greedy), Modular Architecture
 
-**Development Tools (both projects):** Notepad++, VS Code, PyCharm, Git, GitHub, Java
+**Development Tools (both projects):** Java, VS Code, PyCharm
 
 ## Extracurricular Activities & Certifications
 
